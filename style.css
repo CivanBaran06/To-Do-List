@@ -1,19 +1,129 @@
+/* Genel body */
 body {
-  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f7fa; /* Açık ve sade arka plan */
+  color: #333;
   min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Kart tasarımı */
+.container {
+  max-width: 600px;
+  width: 100%;
 }
 
 .card {
-  border-radius: 15px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
+/* Başlık */
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Input ve butonlar */
+.input-group input {
+  border-radius: 8px 0 0 8px;
+  border: 1px solid #ccc;
+  padding: 0.6rem;
+  flex: 1;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+.input-group button {
+  border-radius: 0 8px 8px 0;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.6rem 1rem;
+  transition: all 0.2s;
+}
+
+.input-group button:hover {
+  background: #0069d9;
+  transform: translateY(-1px);
+}
+
+/* Liste elemanları */
 .list-group-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0.7rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  transition: all 0.2s;
 }
 
+.list-group-item:hover {
+  background: #f0f4ff;
+}
+
+/* Tamamlanan görev */
 .done {
   text-decoration: line-through;
-  color: gray;
+  color: #999;
+}
+
+/* Liste butonları */
+.list-group-item button {
+  border: none;
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.list-group-item button:hover {
+  transform: scale(1.05);
+}
+
+/* Uyarı mesajı */
+.alert {
+  border-radius: 12px;
+  font-weight: 600;
+  text-align: center;
+  background: #ffc107;
+  color: #333;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+}
+
+/* Sayfa geçiş butonları */
+a.btn-outline-secondary {
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  color: #007bff;
+  border: 2px solid #007bff;
+  transition: all 0.2s;
+  text-decoration: none;
+}
+
+a.btn-outline-secondary:hover {
+  background: #007bff;
+  color: #fff;
+  transform: translateY(-1px);
 }
